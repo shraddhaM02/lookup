@@ -1,0 +1,147 @@
+{
+  "folderId": "IqDGPCnQpAWUGAMIabSDB",
+  "appId": "FWuLTGsNLcGlbZFABdVJz",
+  "id": "lQGanaHyVzzxbtfaNjfzO",
+  "name": "New Workflow",
+  "type": "ORCHESTRATION",
+  "itemType": "workflow",
+  "version": "0.0.1",
+  "steps": [
+    {
+      "id": "XQBpKUkhWuLAkNNUKYexd",
+      "stepName": "End",
+      "stepType": "END",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "End",
+        "activityGroup": "Common",
+        "activityType": "END",
+        "name": "End",
+        "sourceSchemas": [
+          "RxXLaYTjsmCohoWjWnsag"
+        ],
+        "targetSchema": "sHbSKIzgggRPJPQSywwoG"
+      }
+    },
+    {
+      "id": "RxXLaYTjsmCohoWjWnsag",
+      "stepName": "RESTService",
+      "stepType": "EVENT_SOURCE",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "RESTService",
+        "activityGroup": "HTTP",
+        "activityType": "EVENT_SOURCE",
+        "headers": [
+          {
+            "name": "testHeader",
+            "defaultValue": "$:{\"id\":{\"${TestGVs.first_1}\":\"WBbPQZCSCnmosdskaYeyc/OLjDgqSdkQevUvJXcBSJu\"},\"name\":\"${TestGVs.first_1}\"}",
+            "inRequest": true,
+            "inResponse": true,
+            "required": true
+          },
+          {
+            "name": "another",
+            "defaultValue": "$:{\"id\":{\"${TestGVs.second_1}\":\"WBbPQZCSCnmosdskaYeyc/nRxFLGKoZvCesoZSEBtXv\"},\"name\":\"${TestGVs.second_1}\"}",
+            "inRequest": true,
+            "inResponse": true,
+            "required": true
+          }
+        ],
+        "name": "RESTService",
+        "description": "",
+        "path": "/test",
+        "method": [
+          "GET"
+        ],
+        "allowedMediaTypes": [
+          "application/json"
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "output": "",
+        "showHttpFormSelectionPanel": false,
+        "sourceSchemas": []
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "id": "initialEdge",
+      "from": "RxXLaYTjsmCohoWjWnsag",
+      "to": "XQBpKUkhWuLAkNNUKYexd",
+      "handleMap": {
+        "source": "RxXLaYTjsmCohoWjWnsag_1",
+        "target": "XQBpKUkhWuLAkNNUKYexd_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#8c8c8c"
+    }
+  ],
+  "diagram": {
+    "XQBpKUkhWuLAkNNUKYexd": {
+      "x": 512,
+      "y": 48,
+      "handles": [
+        {
+          "type": "source",
+          "position": "left",
+          "id": "XQBpKUkhWuLAkNNUKYexd_1"
+        }
+      ],
+      "sourcePosition": null,
+      "targetPosition": "left"
+    },
+    "RxXLaYTjsmCohoWjWnsag": {
+      "x": 16,
+      "y": 48,
+      "handles": [
+        {
+          "type": "source",
+          "position": "right",
+          "id": "RxXLaYTjsmCohoWjWnsag_1"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": null
+    }
+  },
+  "notes": [],
+  "mappings": {
+    "XQBpKUkhWuLAkNNUKYexd": {
+      "metaInfo": {
+        "id": "XQBpKUkhWuLAkNNUKYexd",
+        "versionInfo": {
+          "version": "1.0.0"
+        },
+        "name": "End",
+        "description": ""
+      },
+      "mappings": {
+        "End": {
+          "flight_number": "$.gv.TestGVs.first_1",
+          "passengers": [
+            {
+              "age": "$.gv.TestGVs.second_1",
+              "__arrayItemName__": "passenger1"
+            }
+          ]
+        }
+      },
+      "attributes": {}
+    }
+  },
+  "config": {
+    "name": "New Workflow"
+  },
+  "workflowName": "New Workflow"
+}

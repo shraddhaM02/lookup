@@ -1,0 +1,91 @@
+{
+  "QJvVHBhNEDXrdFZillNXu": {
+    "id": "QJvVHBhNEDXrdFZillNXu",
+    "appId": "FWuLTGsNLcGlbZFABdVJz",
+    "userId": "2b2f5acb-bc4f-4862-ab10-bbd82e428a04",
+    "name": "TestGVs",
+    "enabled": true,
+    "globalVariableType": null,
+    "description": null,
+    "createdBy": "2b2f5acb-bc4f-4862-ab10-bbd82e428a04",
+    "createdTime": "2025-08-21T10:19:21.459Z",
+    "lastModifiedBy": "2b2f5acb-bc4f-4862-ab10-bbd82e428a04",
+    "lastModified": "2025-08-21T10:19:21.459Z",
+    "variables": [
+      {
+        "id": "cWnqRdZdXFZajXPoNrkzw",
+        "type": "string",
+        "name": "first",
+        "enabled": true,
+        "defaultValue": "hello",
+        "scope": "Application",
+        "description": "",
+        "groupId": "EcNSMnOjbLtogsItptYef",
+        "globalVariableType": ""
+      },
+      {
+        "id": "ibKiiPFketSeMALhefwah",
+        "type": "number",
+        "name": "second",
+        "enabled": true,
+        "defaultValue": "123",
+        "scope": "Application",
+        "description": "",
+        "groupId": "EcNSMnOjbLtogsItptYef",
+        "globalVariableType": ""
+      },
+      {
+        "scope": "Application",
+        "description": "",
+        "defaultValue": "hello",
+        "enabled": true,
+        "type": "string",
+        "name": "first_1",
+        "groupId": "EcNSMnOjbLtogsItptYef",
+        "id": "OLjDgqSdkQevUvJXcBSJu",
+        "globalVariableType": ""
+      },
+      {
+        "scope": "Application",
+        "description": "",
+        "defaultValue": "123",
+        "enabled": true,
+        "type": "number",
+        "name": "second_1",
+        "groupId": "EcNSMnOjbLtogsItptYef",
+        "id": "nRxFLGKoZvCesoZSEBtXv",
+        "globalVariableType": ""
+      }
+    ],
+    "version": "0.0.1",
+    "gitEnabled": true
+  },
+  "syyUWMUFdfITRZtpHofvx": {
+    "id": "syyUWMUFdfITRZtpHofvx",
+    "appId": "FWuLTGsNLcGlbZFABdVJz",
+    "userId": "2b2f5acb-bc4f-4862-ab10-bbd82e428a04",
+    "name": "NewGV",
+    "enabled": true,
+    "globalVariableType": null,
+    "description": null,
+    "createdBy": "2b2f5acb-bc4f-4862-ab10-bbd82e428a04",
+    "createdTime": "2025-08-21T10:19:21.448Z",
+    "lastModifiedBy": "2b2f5acb-bc4f-4862-ab10-bbd82e428a04",
+    "lastModified": "2025-08-21T10:19:21.448Z",
+    "variables": [
+      {
+        "id": "YUSGjVYiEQoPfkLLPFAis",
+        "name": "first",
+        "type": "string",
+        "defaultValue": "hello",
+        "enabled": true,
+        "groupId": "YtuZepSQajppIomQeLScR",
+        "globalVariableType": "",
+        "description": "",
+        "scope": "Application"
+      }
+    ],
+    "version": "0.0.1",
+    "gitEnabled": true
+  }
+}
